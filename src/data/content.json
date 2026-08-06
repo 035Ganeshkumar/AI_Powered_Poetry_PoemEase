@@ -1,0 +1,285 @@
+{
+  "topics": [
+    {
+      "id": "love",
+      "title": "Love",
+      "description": "Express feelings of affection, romance, and deep connection",
+      "icon": "heart",
+      "color": "rose"
+    },
+    {
+      "id": "loneliness",
+      "title": "Loneliness",
+      "description": "Explore solitude, isolation, and the search for connection",
+      "icon": "user",
+      "color": "blue"
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "description": "Capture the beauty and power of the natural world",
+      "icon": "leaf",
+      "color": "green"
+    },
+    {
+      "id": "growth",
+      "title": "Personal Growth",
+      "description": "Reflect on self-improvement, learning, and transformation",
+      "icon": "trending-up",
+      "color": "purple"
+    },
+    {
+      "id": "loss",
+      "title": "Loss & Grief",
+      "description": "Process feelings of sadness, mourning, and letting go",
+      "icon": "cloud-rain",
+      "color": "gray"
+    },
+    {
+      "id": "hope",
+      "title": "Hope & Dreams",
+      "description": "Express optimism, aspirations, and future possibilities",
+      "icon": "star",
+      "color": "yellow"
+    }
+  ],
+  "emotions": {
+    "love": [
+      { "id": "passion", "title": "Passion", "intensity": "high" },
+      { "id": "tenderness", "title": "Tenderness", "intensity": "medium" },
+      { "id": "longing", "title": "Longing", "intensity": "high" },
+      { "id": "devotion", "title": "Devotion", "intensity": "medium" },
+      { "id": "heartbreak", "title": "Heartbreak", "intensity": "high" },
+      { "id": "contentment", "title": "Contentment", "intensity": "low" }
+    ],
+    "loneliness": [
+      { "id": "isolation", "title": "Isolation", "intensity": "high" },
+      { "id": "melancholy", "title": "Melancholy", "intensity": "medium" },
+      { "id": "yearning", "title": "Yearning", "intensity": "high" },
+      { "id": "solitude", "title": "Peaceful Solitude", "intensity": "low" },
+      { "id": "abandonment", "title": "Abandonment", "intensity": "high" }
+    ],
+    "nature": [
+      { "id": "wonder", "title": "Wonder", "intensity": "medium" },
+      { "id": "serenity", "title": "Serenity", "intensity": "low" },
+      { "id": "power", "title": "Raw Power", "intensity": "high" },
+      { "id": "connection", "title": "Connection", "intensity": "medium" },
+      { "id": "freedom", "title": "Freedom", "intensity": "high" }
+    ],
+    "growth": [
+      { "id": "determination", "title": "Determination", "intensity": "high" },
+      { "id": "reflection", "title": "Reflection", "intensity": "medium" },
+      { "id": "courage", "title": "Courage", "intensity": "high" },
+      { "id": "wisdom", "title": "Wisdom", "intensity": "medium" },
+      { "id": "transformation", "title": "Transformation", "intensity": "high" }
+    ],
+    "loss": [
+      { "id": "sorrow", "title": "Deep Sorrow", "intensity": "high" },
+      { "id": "nostalgia", "title": "Nostalgia", "intensity": "medium" },
+      { "id": "acceptance", "title": "Acceptance", "intensity": "low" },
+      { "id": "emptiness", "title": "Emptiness", "intensity": "high" },
+      { "id": "remembrance", "title": "Remembrance", "intensity": "medium" }
+    ],
+    "hope": [
+      { "id": "optimism", "title": "Optimism", "intensity": "medium" },
+      { "id": "faith", "title": "Faith", "intensity": "high" },
+      { "id": "anticipation", "title": "Anticipation", "intensity": "medium" },
+      { "id": "resilience", "title": "Resilience", "intensity": "high" },
+      { "id": "joy", "title": "Pure Joy", "intensity": "high" }
+    ]
+  },
+  "moments": {
+    "love": [
+      { "id": "first_meeting", "title": "First Meeting", "description": "That magical moment when eyes first met" },
+      { "id": "first_kiss", "title": "First Kiss", "description": "The tender moment of first intimacy" },
+      { "id": "separation", "title": "Separation", "description": "The pain of being apart" },
+      { "id": "reunion", "title": "Reunion", "description": "Coming back together after time apart" },
+      { "id": "quiet_moments", "title": "Quiet Moments", "description": "Simple, peaceful times together" },
+      { "id": "arguments", "title": "Arguments", "description": "Conflicts and misunderstandings" }
+    ],
+    "loneliness": [
+      { "id": "empty_room", "title": "Empty Room", "description": "Sitting alone in silence" },
+      { "id": "crowded_place", "title": "Alone in Crowd", "description": "Feeling isolated among many people" },
+      { "id": "midnight_thoughts", "title": "Midnight Thoughts", "description": "Late night contemplations" },
+      { "id": "missing_someone", "title": "Missing Someone", "description": "Aching for someone's presence" },
+      { "id": "seeking_connection", "title": "Seeking Connection", "description": "Trying to reach out to others" }
+    ],
+    "nature": [
+      { "id": "sunrise", "title": "Sunrise", "description": "The birth of a new day" },
+      { "id": "storm", "title": "Storm", "description": "Nature's raw power unleashed" },
+      { "id": "forest_walk", "title": "Forest Walk", "description": "Peaceful journey through trees" },
+      { "id": "ocean_waves", "title": "Ocean Waves", "description": "The rhythm of the sea" },
+      { "id": "mountain_peak", "title": "Mountain Peak", "description": "Standing atop the world" },
+      { "id": "garden", "title": "Garden", "description": "Life growing and blooming" }
+    ],
+    "growth": [
+      { "id": "overcoming_fear", "title": "Overcoming Fear", "description": "Facing what scares you most" },
+      { "id": "learning_lesson", "title": "Learning a Lesson", "description": "Gaining wisdom from experience" },
+      { "id": "making_change", "title": "Making a Change", "description": "Deciding to transform your life" },
+      { "id": "helping_others", "title": "Helping Others", "description": "Finding purpose in service" },
+      { "id": "self_discovery", "title": "Self Discovery", "description": "Understanding who you truly are" }
+    ],
+    "loss": [
+      { "id": "saying_goodbye", "title": "Saying Goodbye", "description": "The final farewell" },
+      { "id": "empty_chair", "title": "Empty Chair", "description": "The absence where someone used to be" },
+      { "id": "memories", "title": "Cherished Memories", "description": "Holding onto what remains" },
+      { "id": "letting_go", "title": "Letting Go", "description": "Learning to release what's gone" },
+      { "id": "finding_peace", "title": "Finding Peace", "description": "Coming to terms with loss" }
+    ],
+    "hope": [
+      { "id": "new_beginning", "title": "New Beginning", "description": "Starting fresh with possibilities" },
+      { "id": "breakthrough", "title": "Breakthrough", "description": "Moment when everything clicks" },
+      { "id": "supporting_dream", "title": "Chasing Dreams", "description": "Pursuing what matters most" },
+      { "id": "overcoming_odds", "title": "Overcoming Odds", "description": "Succeeding against expectations" },
+      { "id": "bright_future", "title": "Bright Future", "description": "Looking forward with excitement" }
+    ]
+  },
+  "rhymes": {
+    "love": [
+      { "word": "heart", "rhymes": ["start", "part", "art", "smart", "chart"] },
+      { "word": "soul", "rhymes": ["whole", "goal", "role", "control", "toll"] },
+      { "word": "dream", "rhymes": ["gleam", "beam", "seem", "stream", "cream"] },
+      { "word": "fire", "rhymes": ["desire", "inspire", "require", "admire", "aspire"] },
+      { "word": "light", "rhymes": ["bright", "night", "sight", "height", "flight"] }
+    ],
+    "loneliness": [
+      { "word": "alone", "rhymes": ["stone", "bone", "grown", "thrown", "known"] },
+      { "word": "empty", "rhymes": ["plenty", "twenty", "gentry", "entry", "century"] },
+      { "word": "silence", "rhymes": ["violence", "guidance", "compliance", "reliance", "defiance"] },
+      { "word": "shadow", "rhymes": ["meadow", "narrow", "arrow", "sparrow", "harrow"] },
+      { "word": "tears", "rhymes": ["years", "fears", "cheers", "peers", "gears"] }
+    ],
+    "nature": [
+      { "word": "tree", "rhymes": ["free", "sea", "bee", "key", "glee"] },
+      { "word": "wind", "rhymes": ["pinned", "sinned", "thinned", "grinned", "skinned"] },
+      { "word": "mountain", "rhymes": ["fountain", "certain", "curtain", "maintain", "contain"] },
+      { "word": "river", "rhymes": ["deliver", "shiver", "quiver", "liver", "silver"] },
+      { "word": "sky", "rhymes": ["high", "fly", "try", "cry", "why"] }
+    ],
+    "growth": [
+      { "word": "change", "rhymes": ["range", "strange", "arrange", "exchange", "rearrange"] },
+      { "word": "strong", "rhymes": ["long", "song", "wrong", "belong", "along"] },
+      { "word": "rise", "rhymes": ["wise", "size", "prize", "surprise", "demise"] },
+      { "word": "path", "rhymes": ["math", "wrath", "bath", "aftermath", "behalf"] },
+      { "word": "future", "rhymes": ["suture", "nature", "feature", "creature", "teacher"] }
+    ],
+    "loss": [
+      { "word": "gone", "rhymes": ["drawn", "dawn", "lawn", "spawn", "yawn"] },
+      { "word": "pain", "rhymes": ["rain", "gain", "main", "brain", "chain"] },
+      { "word": "memory", "rhymes": ["cemetery", "temporary", "secretary", "necessary", "legendary"] },
+      { "word": "miss", "rhymes": ["kiss", "bliss", "this", "abyss", "dismiss"] },
+      { "word": "goodbye", "rhymes": ["cry", "sky", "try", "why", "sigh"] }
+    ],
+    "hope": [
+      { "word": "bright", "rhymes": ["light", "sight", "height", "might", "flight"] },
+      { "word": "dream", "rhymes": ["beam", "gleam", "stream", "cream", "team"] },
+      { "word": "tomorrow", "rhymes": ["borrow", "sorrow", "narrow", "arrow", "sparrow"] },
+      { "word": "shine", "rhymes": ["mine", "line", "fine", "wine", "divine"] },
+      { "word": "new", "rhymes": ["true", "blue", "view", "grew", "flew"] }
+    ]
+  },
+  "phrases": {
+    "love": [
+      "Hearts intertwined like ancient vines",
+      "Love's gentle whisper in the storm",
+      "Two souls dancing in harmony",
+      "The warmth of your embrace",
+      "Love letters written in starlight",
+      "A thousand sunsets in your eyes"
+    ],
+    "loneliness": [
+      "Echoes in an empty hall",
+      "Shadows dancing with solitude",
+      "The silence speaks volumes",
+      "Islands of thought in vast oceans",
+      "Footsteps on forgotten paths",
+      "Conversations with the moon"
+    ],
+    "nature": [
+      "Whispers of the ancient forest",
+      "Mountains crowned with morning mist",
+      "Rivers carving stories in stone",
+      "The earth's heartbeat in my chest",
+      "Petals painted by the dawn",
+      "Thunder's symphony echoes"
+    ],
+    "growth": [
+      "Phoenix rising from ashes",
+      "Seeds breaking through concrete",
+      "Climbing mountains within myself",
+      "Butterflies emerging from cocoons",
+      "Storms that teach us to dance",
+      "Roots growing deeper in darkness"
+    ],
+    "loss": [
+      "Empty chairs hold memories",
+      "Photographs yellowed by time",
+      "The space where laughter lived",
+      "Tears watering gardens of remembrance",
+      "Ghosts of what used to be",
+      "Love that transcends goodbye"
+    ],
+    "hope": [
+      "Dawn breaking through the longest night",
+      "Stars born from cosmic dust",
+      "Bridges built from broken dreams",
+      "Light at the end of tunnels",
+      "Tomorrow's promises whisper",
+      "Hope planted in winter soil"
+    ]
+  },
+  "themes": [
+  {
+    "id": "vintage",
+    "name": "Vintage Paper",
+    "description": "Classic, timeless writing experience",
+    "preview": "bg-amber-50 text-amber-900",
+    "styles": {
+      "background": "bg-gradient-to-br from-amber-50 to-orange-50",
+      "text": "text-amber-900",
+      "accent": "text-amber-700",
+      "border": "border-amber-200",
+      "card": "bg-amber-25 border-amber-100 shadow-amber-100"
+    }
+  },
+  {
+    "id": "minimalist",
+    "name": "Minimalist Light",
+    "description": "Clean, distraction-free environment",
+    "preview": "bg-white text-gray-800",
+    "styles": {
+      "background": "bg-gradient-to-br from-white to-gray-50",
+      "text": "text-gray-800",
+      "accent": "text-gray-600",
+      "border": "border-gray-200",
+      "card": "bg-white border-gray-100 shadow-gray-100"
+    }
+  },
+ {
+  "id": "dark",
+  "name": "Soothing Dark Mode",
+  "description": "Easy on the eyes for long writing sessions",
+  "preview": "bg-slate-800 text-slate-100",
+  "styles": {
+    "background": "bg-slate-900",
+    "text": "text-slate-100",
+    "accent": "text-slate-300",
+    "border": "border-slate-600",
+    "card": "bg-slate-800 border-slate-700 shadow-slate-900"
+  }
+},
+  {
+    "id": "sunset",
+    "name": "Poetic Sunset",
+    "description": "Warm, inspiring atmosphere",
+    "preview": "bg-orange-100 text-orange-900",
+    "styles": {
+      "background": "bg-gradient-to-br from-orange-100 via-pink-50 to-red-100",
+      "text": "text-orange-900",
+      "accent": "text-orange-700",
+      "border": "border-orange-200",
+      "card": "bg-orange-50 border-orange-100 shadow-orange-100"
+    }
+  }
+]
+}
